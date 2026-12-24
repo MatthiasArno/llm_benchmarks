@@ -4,6 +4,15 @@
 
 [← Alle Benchmarks](../readme.md)
 
+- **Lokaler Rechner:** MAC5 Ultra 36/80/256G
+- **Harness:** Claude Code 2.1.358
+
+In den letzten Wochen und Monaten sind einige neue lokale Modelle erschienen, die in diesem Projekt einer kleinen "ad hoc" Aufgabe unterzogen werden.
+Die Ergebnisse sind manuell bewertet, haben keinen Anspruch auf Vollständigkeit und die Prompts sind buchstäblich zwischen "Tür und Angel" entstanden.
+Aber hier zeigt sich dann schon deutlich, wie die Modelle Zweck und Absicht des Nutzers erkennen ...
+
+## Aufgabe
+
 Die Modelle bekommen einen Ordner mit 82 Fotos einer Radreise (Vogtland – Mulde – Elbe, August 2026) und sollen daraus die letzte Seite eines Fotobuchs gestalten: eine Seite von 18 × 13 cm mit Karte, Tourverlauf und kurzen Erklärungen zu den Bildern. Dafür müssen sie GPS-Daten auslesen, Bildinhalte erkennen, Orte recherchieren und alles lesbar anordnen.
 
 Die Originalfotos sind nicht Teil dieses Repositorys.
@@ -37,7 +46,6 @@ Sortiert nach Gesamtpunktzahl, bei Gleichstand nach Zeit. Ein Klick auf Lauf ode
 | [12](ergebnisse/lauf-12.pdf) | [Mistral5-nano](ergebnisse/lauf-12.pdf) | 95B | – | Lokal | high | [naive](prompts/prompt-naive.txt) | 90 | 2 | 2 | 0 | 0 | **4** |
 
 ### Anmerkungen
-- **Lokaler Rechner:** MAC5 Ultra 36/80/256G
 - **Lauf 10:** Modell lieferte nur PNG; PDF daraus erzeugt
 - **Lauf 12:** Rückfrage des Modells, ob nur GPS- oder auch Bilddaten genutzt werden sollen
 - **Lauf 13:** Rückfrage des Modells nach einer GPX-Datei; Antwort: Bildpunkte verwenden
