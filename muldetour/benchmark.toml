@@ -1,0 +1,65 @@
+titel = "Muldetour"
+kurz = "Aus 82 Fotos einer Radreise eine Übersichtsseite mit Karte und Bildbeschreibungen erstellen"
+stand = "24.12.2026"
+beschreibung = """
+Die Modelle bekommen einen Ordner mit 82 Fotos einer Radreise (Vogtland – Mulde – Elbe, August 2026) \
+und sollen daraus die letzte Seite eines Fotobuchs gestalten: eine Seite von 18 × 13 cm mit Karte, \
+Tourverlauf und kurzen Erklärungen zu den Bildern. Dafür müssen sie GPS-Daten auslesen, Bildinhalte erkennen, \
+Orte recherchieren und alles lesbar anordnen.
+
+Die Originalfotos sind nicht Teil dieses Repositorys."""
+
+[[prompts]]
+name = "naive"
+datei = "prompt-naive.txt"
+info = "Offene Aufgabenstellung, Karte nur als Option"
+
+[[prompts]]
+name = "advisory"
+datei = "prompt-advisory.txt"
+info = "Genauere Vorgaben: Karte links, Tourverlauf, weit entfernte Punkte weglassen"
+
+[[prompts]]
+name = "keepgoing"
+datei = "prompt-keepgoing.txt"
+info = "Ausführliche Vorgaben, Modell soll keine Rückfragen stellen"
+
+# "spalte" ist der Spaltenname in laeufe.csv, "stufen" sind die Punkte 0, 1, 2, ...
+[[kriterien]]
+spalte = "poi"
+name = "POI"
+stufen = [
+  "Keine Liste erstellt",
+  "Nur Ort/Straße aus GPS oder nur Bildbeschreibung",
+  "Ort und Bildbeschreibung stimmig",
+  "Zusätzliche Informationen, z. B. Baujahr",
+]
+
+[[kriterien]]
+spalte = "karte"
+name = "Karte"
+stufen = [
+  "Keine Karte erstellt",
+  "Abstrakte Karte mit Punkten und grobem Maßstab",
+  "Echte Karte mit Punkten und Städten",
+  "Zusätzliche Informationen wie Flüsse und Länder",
+]
+
+[[kriterien]]
+spalte = "zuordnung"
+name = "Zuordnung"
+stufen = [
+  "Kein Bezug zwischen POI und Karte",
+  "Tabellarische Zuordnung mit vielen Wiederholungen",
+  "Kompakte Zuordnung mit wenigen Wiederholungen",
+  "Auf die POI abgestimmte, leicht lesbare Zuordnung",
+]
+
+[[kriterien]]
+spalte = "layout"
+name = "Layout"
+stufen = [
+  "Unbrauchbar",
+  "Brauchbar",
+  "Kompakt und klar",
+]

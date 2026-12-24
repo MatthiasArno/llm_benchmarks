@@ -1,0 +1,8 @@
+Ich habe ein Fotobuch erstellt und möchte auf der letzten Seite eine Beschreibung der Seiten und Bilder hinzufügen. Im Ordner befinden sich Bilder mit dem Filenamen Seite_Bildnummer_Datum_Uhrzeit. Die Bilder enthalten zusätzlich GPS Koordinaten und weitere Metainformation. Recherchiere anhand der Position und des Bildinhaltes Erklärung=Sehenswertes und erstelle ein csv Tabelle mit allen wesentlichen Informationen. Beschränke die Menge and Zusatzinformationen auf Schlagworte bzw. ein Minimum, aber gehe über das reine Auflisten von Ortsnamen deutlich hinaus.
+
+Erstelle auf Basis dieser Informationen im zweiten Schritt eine Übersichtskarte mit Breite=18 und Höhe=13 cm, auf der du diese Information kompakt und gut lesbar darstellst. Seite, Bildnummer, Datum, Ort, Erklärung.
+
+Erstelle hierzu eine schematische Landkarte an der linken Seite mit dem Verlauf der Tour, Flüssen, Städten und geografisch interessanten Informationen. Ordne daneben die Information aus der Tabelle zu. Das Ergebniss soll ein professioneller Tourenverlauf und eine informative, aber kompakte Tourenbeschreibung sein.
+
+Stelle keine Fragen, mache einfach und mache das Beste daraus!
+

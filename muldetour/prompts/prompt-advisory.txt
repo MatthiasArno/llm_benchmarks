@@ -1,0 +1,5 @@
+Ich habe ein Fotobuch erstellt und möchte auf der letzten Seite eine Beschreibung der Seiten und Bilder hinzufügen. Im Ordner befinden sich Bilder mit dem Filenamen Seite_Bildnummer_Datum_Uhrzeit. 1) Erstelle  
+eine Liste in csv, wobei jedes Element eine Spalte bekommt. 2) Füge eine Spalte mit den GPS Korrdinaten hinzu 3) Wenn ein historisches Gebäude, eine Stadt oder ein Naturelement zu erkennen ist, füge eine       
+Spalte mit Erklärung hinzu.
+Erstelle auf Basis dieser Informationen im zweiten Schritt eine Übersichtskarte mit Breite=18 und Höhe=13 cm, auf der du diese Information kompakt und gut lesbar darstellst. Seite, Bild#, Datum, Ort, Erklärung.     
+Erstelle hierzu eine Karte an der linken Seite mit dem Verlauf der Tour und markiere die Punkte. Lasse Entfernunge über 120km weg (erster Wegpunkt, nur Radstrecken). Wenn sinnvoll, erstelle ein python scripte dafür. Achte auf ein perfektes Ergebnis. 

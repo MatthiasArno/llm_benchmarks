@@ -1,0 +1,15 @@
+lauf,modell,parameter_mrd,quantisierung,betrieb,think,prompt,zeit_min,poi,karte,zuordnung,layout,ergebnis,anmerkung
+1,Opus5.5,,,Cloud,high,naive,28,3,3,3,2,lauf-01.pdf,
+2,Deepseek4.1-flash,760,Q2,Lokal,high,naive,84,3,1,1,1,lauf-02.pdf,
+3,Qwen40:35A3B,35,Q4,Lokal,high,naive,12,1,1,1,1,lauf-03.pdf,
+4,Qwen3.8-flash,120,Q4,Lokal,high,naive,91,1,2,2,0,lauf-04.pdf,
+5,Deepseek4.1-flash,760,,Cloud,high,naive,15,3,2,2,1,lauf-05.pdf,"Zeit unsicher: Lauf war unterbrochen, weil das Guthaben aufgebraucht war. Kosten 0,27 $, rund 27 Mio. Tokens (davon 25,5 Mio. Cache-Treffer)"
+6,Deepseek4.1-flash,760,Q2,Lokal,high,naive,59,2,1,2,2,lauf-06.pdf,Optimierte lokale Variante
+7,Deepseek4.1-flash,760,Q2,Lokal,high,advisory,61,3,2,1,1,lauf-07.pdf,Optimierte lokale Variante
+8,Deepseek4.1-flash,760,,Cloud,high,advisory,28,3,2,3,2,lauf-08.pdf,
+9,Deepseek4.1-flash,760,Q2,Lokal,high,advisory,61,2,2,3,2,lauf-09.pdf,"Optimierte lokale Variante, zweiter Versuch"
+10,Qwen40:35A3B,35,Q4,Lokal,high,advisory,17,1,2,1,1,lauf-10.pdf,Modell lieferte nur PNG; PDF daraus erzeugt
+11,Qwen40:35A3B,35,Q4,Lokal,max,advisory,17,1,1,1,1,lauf-11.pdf,
+12,Mistral5-nano,95,,Lokal,high,naive,90,2,2,0,0,lauf-12.pdf,"Rückfrage des Modells, ob nur GPS- oder auch Bilddaten genutzt werden sollen"
+13,Mistral5-nano,95,,Lokal,high,advisory,16,1,1,1,1,lauf-13.pdf,Rückfrage des Modells nach einer GPX-Datei; Antwort: Bildpunkte verwenden
+14,Mistral5-nano,95,,Lokal,high,keepgoing,52,1,1,2,1,lauf-14.pdf,"Automatische Geocoding-Abfrage war blockiert. Modell lieferte nur PNG/SVG; PDF aus PNG erzeugt"
