@@ -11,6 +11,8 @@ In den letzten Wochen und Monaten sind einige neue lokale Modelle erschienen, di
 Die Ergebnisse sind manuell bewertet, haben keinen Anspruch auf Vollständigkeit und die Prompts sind buchstäblich zwischen "Tür und Angel" entstanden.
 Aber hier zeigt sich dann schon deutlich, wie die Modelle Zweck und Absicht des Nutzers erkennen ...
 
+Vorneweg: "Kleine" Modelle einschliesslich Qwen3.8-flash (120B) produzieren keine wirklich brauchbaren Ergebnisse. Mistral5-flash und Deepseek4.1-flash sind in diesem Test gleichauf. Der eine Punkt Abstand auf Opus5.5 erscheint mit Blick auf das Endergebniss allerdings ein wenig geschmeichelt.
+
 ## Aufgabe
 
 Die Modelle bekommen einen Ordner mit 82 Fotos einer Radreise (Vogtland – Mulde – Elbe, August 2026) und sollen daraus die letzte Seite eines Fotobuchs gestalten: eine Seite von 18 × 13 cm mit Karte, Tourverlauf und kurzen Erklärungen zu den Bildern. Dafür müssen sie GPS-Daten auslesen, Bildinhalte erkennen, Orte recherchieren und alles lesbar anordnen.

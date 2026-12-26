@@ -13,3 +13,5 @@ lauf,modell,parameter_mrd,quantisierung,betrieb,think,prompt,zeit_min,poi,karte,
 12,Mistral5-nano,95,,Lokal,high,naive,90,2,2,0,0,lauf-12.pdf,"Rückfrage des Modells, ob nur GPS- oder auch Bilddaten genutzt werden sollen"
 13,Mistral5-nano,95,,Lokal,high,advisory,16,1,1,1,1,lauf-13.pdf,Rückfrage des Modells nach einer GPX-Datei; Antwort: Bildpunkte verwenden
 14,Mistral5-nano,95,,Lokal,high,keepgoing,52,1,1,2,1,lauf-14.pdf,"Automatische Geocoding-Abfrage war blockiert. Modell lieferte nur PNG/SVG; PDF aus PNG erzeugt"
+15,Misral5-flash,422,Q3,Lokal,high,naive,46,2,1,1,1,lauf-15.pdf
+16,Misral5-flash,422,Q3,Lokal,high,advisory,53,3,2,3,2,lauf-16.pdf
