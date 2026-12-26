@@ -2,9 +2,18 @@ titel = "Muldetour"
 kurz = "Aus 82 Fotos einer Radreise eine Übersichtsseite mit Karte und Bildbeschreibungen erstellen"
 stand = "24.12.2026"
 beschreibung = """
-Die Modelle bekommen einen Ordner mit 82 Fotos einer Radreise (Vogtland – Mulde – Elbe, August 2026) \
-und sollen daraus die letzte Seite eines Fotobuchs gestalten: eine Seite von 18 × 13 cm mit Karte, \
-Tourverlauf und kurzen Erklärungen zu den Bildern. Dafür müssen sie GPS-Daten auslesen, Bildinhalte erkennen, \
+
+- **Lokaler Rechner:** MAC5 Ultra 36/80/256G
+- **Harness:** Claude Code 2.1.358
+
+In den letzten Wochen und Monaten sind einige neue lokale Modelle erschienen, die in diesem Projekt einer kleinen "ad hoc" Aufgabe unterzogen werden.
+Die Ergebnisse sind manuell bewertet, haben keinen Anspruch auf Vollständigkeit und die Prompts sind buchstäblich zwischen "Tür und Angel" entstanden.
+Aber hier zeigt sich dann schon deutlich, wie die Modelle Zweck und Absicht des Nutzers erkennen. Möglicherweise werden die Ergebnisse auch vom Claude Code Harness
+beeinflusst, der für leistungsfähige Modelle gedacht ist. Also bitte mit Vorsicht geniessen.
+
+Die Modelle bekommen einen Ordner mit 82 Fotos einer Radreise (Vogtland – Mulde – Elbe, August 2026)
+und sollen daraus die letzte Seite eines Fotobuchs gestalten: eine Seite von 18 × 13 cm mit Karte,
+Tourverlauf und kurzen Erklärungen zu den Bildern. Dafür müssen sie GPS-Daten auslesen, Bildinhalte erkennen,
 Orte recherchieren und alles lesbar anordnen.
 
 Die Originalfotos sind nicht Teil dieses Repositorys."""

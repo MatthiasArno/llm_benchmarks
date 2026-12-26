@@ -4,7 +4,18 @@
 
 [← Alle Benchmarks](../readme.md)
 
-Die Modelle bekommen einen Ordner mit 82 Fotos einer Radreise (Vogtland – Mulde – Elbe, August 2026) und sollen daraus die letzte Seite eines Fotobuchs gestalten: eine Seite von 18 × 13 cm mit Karte, Tourverlauf und kurzen Erklärungen zu den Bildern. Dafür müssen sie GPS-Daten auslesen, Bildinhalte erkennen, Orte recherchieren und alles lesbar anordnen.
+- **Lokaler Rechner:** MAC5 Ultra 36/80/256G
+- **Harness:** Claude Code 2.1.358
+
+In den letzten Wochen und Monaten sind einige neue lokale Modelle erschienen, die in diesem Projekt einer kleinen "ad hoc" Aufgabe unterzogen werden.
+Die Ergebnisse sind manuell bewertet, haben keinen Anspruch auf Vollständigkeit und die Prompts sind buchstäblich zwischen "Tür und Angel" entstanden.
+Aber hier zeigt sich dann schon deutlich, wie die Modelle Zweck und Absicht des Nutzers erkennen. Möglicherweise werden die Ergebnisse auch vom Claude Code Harness
+beeinflusst, der für leistungsfähige Modelle gedacht ist. Also bitte mit Vorsicht geniessen.
+
+Die Modelle bekommen einen Ordner mit 82 Fotos einer Radreise (Vogtland – Mulde – Elbe, August 2026)
+und sollen daraus die letzte Seite eines Fotobuchs gestalten: eine Seite von 18 × 13 cm mit Karte,
+Tourverlauf und kurzen Erklärungen zu den Bildern. Dafür müssen sie GPS-Daten auslesen, Bildinhalte erkennen,
+Orte recherchieren und alles lesbar anordnen.
 
 Die Originalfotos sind nicht Teil dieses Repositorys.
 
@@ -13,25 +24,6 @@ Stand: 24.12.2026
 ## Chart
 
 [![Gesamtpunktzahl nach Modellgröße](chart.svg)](chart.svg)
-
-Ergebnisse zu den Punkten im Chart (PDF):
-
-1. [Opus5.5 · naive · high](ergebnisse/lauf-01.pdf)
-2. [Deepseek4.1-flash · naive · high](ergebnisse/lauf-02.pdf)
-3. [Qwen40:35A3B · naive · high](ergebnisse/lauf-03.pdf)
-4. [Qwen3.8-flash · naive · high](ergebnisse/lauf-04.pdf)
-5. [Deepseek4.1-flash · naive · high](ergebnisse/lauf-05.pdf)
-6. [Deepseek4.1-flash · naive · high](ergebnisse/lauf-06.pdf)
-7. [Deepseek4.1-flash · advisory · high](ergebnisse/lauf-07.pdf)
-8. [Deepseek4.1-flash · advisory · high](ergebnisse/lauf-08.pdf)
-9. [Deepseek4.1-flash · advisory · high](ergebnisse/lauf-09.pdf)
-10. [Qwen40:35A3B · advisory · high](ergebnisse/lauf-10.pdf)
-11. [Qwen40:35A3B · advisory · max](ergebnisse/lauf-11.pdf)
-12. [Mistral5-nano · naive · high](ergebnisse/lauf-12.pdf)
-13. [Mistral5-nano · advisory · high](ergebnisse/lauf-13.pdf)
-14. [Mistral5-nano · keepgoing · high](ergebnisse/lauf-14.pdf)
-15. [Mistral5-flash · naive · high](ergebnisse/lauf-15.pdf)
-16. [Mistral5-flash · advisory · high](ergebnisse/lauf-16.pdf)
 
 ## Ergebnisse
 
@@ -55,17 +47,6 @@ Sortiert nach Gesamtpunktzahl, bei Gleichstand nach Zeit. Ein Klick auf Lauf ode
 | [13](ergebnisse/lauf-13.pdf) | [Mistral5-nano](ergebnisse/lauf-13.pdf) | 95B | – | Lokal | high | [advisory](prompts/prompt-advisory.txt) | 16 | 1 | 1 | 1 | 1 | **4** |
 | [11](ergebnisse/lauf-11.pdf) | [Qwen40:35A3B](ergebnisse/lauf-11.pdf) | 35B | Q4 | Lokal | max | [advisory](prompts/prompt-advisory.txt) | 17 | 1 | 1 | 1 | 1 | **4** |
 | [12](ergebnisse/lauf-12.pdf) | [Mistral5-nano](ergebnisse/lauf-12.pdf) | 95B | – | Lokal | high | [naive](prompts/prompt-naive.txt) | 90 | 2 | 2 | 0 | 0 | **4** |
-
-### Anmerkungen
-
-- **Lauf 5:** Zeit unsicher: Lauf war unterbrochen, weil das Guthaben aufgebraucht war. Kosten 0,27 $, rund 27 Mio. Tokens (davon 25,5 Mio. Cache-Treffer)
-- **Lauf 6:** Optimierte lokale Variante
-- **Lauf 7:** Optimierte lokale Variante
-- **Lauf 9:** Optimierte lokale Variante, zweiter Versuch
-- **Lauf 10:** Modell lieferte nur PNG; PDF daraus erzeugt
-- **Lauf 12:** Rückfrage des Modells, ob nur GPS- oder auch Bilddaten genutzt werden sollen
-- **Lauf 13:** Rückfrage des Modells nach einer GPX-Datei; Antwort: Bildpunkte verwenden
-- **Lauf 14:** Automatische Geocoding-Abfrage war blockiert. Modell lieferte nur PNG/SVG; PDF aus PNG erzeugt
 
 ## Bewertung
 

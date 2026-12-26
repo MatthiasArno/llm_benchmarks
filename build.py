@@ -200,9 +200,7 @@ def benchmark_readme(b, pages):
          f"[![Gesamtpunktzahl nach Modellgröße](chart.svg)]({ziel})\n"]
     if pages:
         z.append(f"**[Interaktives Chart öffnen]({ziel})**: Dort führt jeder Punkt direkt zum Ergebnis.\n")
-    z.append("Ergebnisse zu den Punkten im Chart (PDF):\n")
-    z += [f"{r['lauf']}. [{r['modell']} · {r['prompt']} · {r['think']}]({r['link']})" for r in b["laeufe"]]
-    z += ["\n## Ergebnisse\n", "Sortiert nach Gesamtpunktzahl, bei Gleichstand nach Zeit. "
+    z += ["## Ergebnisse\n", "Sortiert nach Gesamtpunktzahl, bei Gleichstand nach Zeit. "
           "Ein Klick auf Lauf oder Modell öffnet das Ergebnis.\n",
           "| Lauf | Modell | Parameter | Quant. | Betrieb | Think | Prompt | Zeit (min) | "
           + " | ".join(k["name"] for k in ks) + " | Summe |",
@@ -211,9 +209,6 @@ def benchmark_readme(b, pages):
         z.append(f"| [{r['lauf']}]({r['link']}) | [{zelle(r['modell'])}]({r['link']}) | {r['param_text']} | "
                  f"{zelle(r['quantisierung'])} | {r['betrieb']} | {r['think']} | {prompt[r['prompt']]} | {r['zeit_min']} | "
                  + " | ".join(str(r[k["spalte"]]) for k in ks) + f" | **{r['summe']}** |")
-    noten = [r for r in b["laeufe"] if r["anmerkung"]]
-    if noten:
-        z += ["\n### Anmerkungen\n"] + [f"- **Lauf {r['lauf']}:** {r['anmerkung']}" for r in noten]
     n = max(len(k["stufen"]) for k in ks)
     z += ["\n## Bewertung\n", f"Pro Lauf sind höchstens {b['max']} Punkte möglich.\n",
           "| Kriterium | " + " | ".join(f"{i} Punkte" if i != 1 else "1 Punkt" for i in range(n)) + " |",
