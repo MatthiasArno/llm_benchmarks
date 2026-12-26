@@ -6,7 +6,7 @@ Praxisnahe Aufgaben für Sprachmodelle, in der Cloud und lokal, mit allen Ergebn
 
 | Benchmark | Aufgabe | Läufe | Modelle | Bestes Ergebnis | Stand |
 |---|---|--:|--:|---|---|
-| [**Muldetour**](muldetour/readme.md) | Aus 82 Fotos einer Radreise eine Übersichtsseite mit Karte und Bildbeschreibungen erstellen | 14 | 5 | [Opus5.5](muldetour/ergebnisse/lauf-01.pdf) (11/11) | 24.12.2026 |
+| [**Muldetour**](muldetour/readme.md) | Aus 82 Fotos einer Radreise eine Übersichtsseite mit Karte und Bildbeschreibungen erstellen | 16 | 6 | [Opus5.5](muldetour/ergebnisse/lauf-01.pdf) (11/11) | 24.12.2026 |
 
 ## Erweitern
 
