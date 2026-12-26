@@ -33,7 +33,7 @@ Sortiert nach Gesamtpunktzahl, bei Gleichstand nach Zeit. Ein Klick auf Lauf ode
 |--:|---|--:|---|---|---|---|--:|--:|--:|--:|--:|--:|
 | [1](ergebnisse/lauf-01.pdf) | [Opus5.5](ergebnisse/lauf-01.pdf) | unbekannt | – | Cloud | high | [naive](prompts/prompt-naive.txt) | 28 | 3 | 3 | 3 | 2 | **11** |
 | [8](ergebnisse/lauf-08.pdf) | [Deepseek4.1-flash](ergebnisse/lauf-08.pdf) | 760B | – | Cloud | high | [advisory](prompts/prompt-advisory.txt) | 28 | 3 | 2 | 3 | 2 | **10** |
-| [16](ergebnisse/lauf-16.pdf) | [Mistral5-flash](ergebnisse/lauf-16.pdf) | 422B | Q3 | Lokal | high | [advisory](prompts/prompt-advisory.txt) | 53 | 3 | 2 | 3 | 2 | **10** |
+| [16](ergebnisse/lauf-16.pdf) | [Mistral5-flash](ergebnisse/lauf-16.pdf) | 422B | Q3 | Lokal | high | [advisory](prompts/prompt-advisory.txt) | 53 | 2 | 2 | 3 | 2 | **9** |
 | [9](ergebnisse/lauf-09.pdf) | [Deepseek4.1-flash](ergebnisse/lauf-09.pdf) | 760B | Q2 | Lokal | high | [advisory](prompts/prompt-advisory.txt) | 61 | 2 | 2 | 3 | 2 | **9** |
 | [5](ergebnisse/lauf-05.pdf) | [Deepseek4.1-flash](ergebnisse/lauf-05.pdf) | 760B | – | Cloud | high | [naive](prompts/prompt-naive.txt) | 15 | 3 | 2 | 2 | 1 | **8** |
 | [6](ergebnisse/lauf-06.pdf) | [Deepseek4.1-flash](ergebnisse/lauf-06.pdf) | 760B | Q2 | Lokal | high | [naive](prompts/prompt-naive.txt) | 59 | 2 | 1 | 2 | 2 | **7** |
